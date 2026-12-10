@@ -15,3 +15,46 @@ This folder contains my practical Windows IT Support exercises.
 ## Objective
 
 To develop practical skills in diagnosing and resolving common Windows computer problems.
+# Windows 11 Performance Troubleshooting
+
+## Project Overview
+This project documents a practical investigation into a Windows 11 computer experiencing slow performance.
+
+## 1. Problem Description
+A computer user reported that their Windows 11 system was running slowly.
+
+## 2. Initial System Assessment
+
+| Component | Observation |
+|---|---|
+| CPU | 32% |
+| Memory | 65% |
+| Disk | 0% |
+| Reported symptom | General system slowdown |
+
+## 3. Investigation Findings
+
+- Identified Reason Security Engine Service (RSEngineSvc).
+- Observed CPU usage fluctuating during monitoring.
+- Recorded approximately 250 MB memory usage for the Reason Security process.
+- Chrome processes appeared among the higher memory-consuming processes.
+- Microsoft Edge and OneDrive were listed as startup applications.
+
+## 4. Investigation Approach
+
+- Used Task Manager to inspect CPU, memory and disk usage.
+- Reviewed running processes.
+- Checked Windows Services for Reason Security Engine Service.
+- Investigated the service's executable location.
+
+## 5. Current Status
+
+Investigation is ongoing. The root cause has not yet been confirmed, and no security service has been disabled or removed.
+
+## 6. Skills Demonstrated
+
+- Windows 11 troubleshooting
+- Task Manager monitoring
+- Process investigation
+- Windows Services management
+- Basic system performance analysis
